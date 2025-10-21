@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayAnalysis", "ArrayAnalysis\ArrayAnalysis.csproj", "{68B89DB2-1B55-472D-B168-5658D34AB648}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrayAnalysis.Tests", "ArrayAnalysis.Tests\ArrayAnalysis.Tests.csproj", "{B178B51C-6D8E-42DC-A79F-EBC3E1C2E26F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{68B89DB2-1B55-472D-B168-5658D34AB648}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68B89DB2-1B55-472D-B168-5658D34AB648}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68B89DB2-1B55-472D-B168-5658D34AB648}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68B89DB2-1B55-472D-B168-5658D34AB648}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B178B51C-6D8E-42DC-A79F-EBC3E1C2E26F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B178B51C-6D8E-42DC-A79F-EBC3E1C2E26F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B178B51C-6D8E-42DC-A79F-EBC3E1C2E26F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B178B51C-6D8E-42DC-A79F-EBC3E1C2E26F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66EA554C-E3F2-4D60-8964-0D9003AD81DD}
+	EndGlobalSection
+EndGlobal
